@@ -2,6 +2,8 @@
 
 A desktop application built with Python to browse, search, and manage a personal movie catalogue.
 
+Pair project by Geoffrey Prevot and Priscilla ([Priscccc](https://github.com/Priscccc)).
+
 ---
 
 ## Part 1 — Project Presentation & User Manual
